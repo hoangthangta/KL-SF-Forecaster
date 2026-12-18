@@ -8,8 +8,7 @@ learns a phase coupling `G`: `A = P_out^T (sum_l G_l kron W_l) P_in`.
 ## Setup
 
 ```bash
-pip install "numpy<2" pandas scipy scikit-learn tqdm matplotlib PyWavelets
-pip install torch pytorch_wavelets==1.3.0 einops
+pip install numpy pandas scipy scikit-learn tqdm matplotlib PyWavelets
 python download_data.py          # 7 CSV files -> ./dataset
 ```
 
